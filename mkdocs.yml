@@ -1,0 +1,81 @@
+# Project information
+site_name: Krishan Kant
+site_url: https://krishankantag.github.io/
+site_author: Krishan Kant
+site_description: >-
+  Personal profile and portfolio.
+
+# Repository
+repo_name: krishankantag/krishankantag.github.io
+repo_url: https://github.com/krishankantag/krishankantag.github.io
+
+# Copyright (optional)
+copyright: Copyright &copy; Krishan Kant
+
+theme:
+  name: material
+  palette:
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  icon:
+    logo: material/account-circle
+
+# Navigation
+nav:
+  - Home: index.md
+  - About: about.md
+  - Projects: projects.md
+  - Contact: contact.md
+
+# Extensions
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# Social links in the footer
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/krishankantag
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/  # TODO: your LinkedIn
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/  # TODO: your X/Twitter
+
+plugins:
+  - search

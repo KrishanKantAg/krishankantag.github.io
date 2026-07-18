@@ -1,0 +1,9 @@
+# Python virtual environment
+.venv/
+
+# MkDocs build output
+site/
+
+# OS / editor cruft
+.DS_Store
+*.swp
